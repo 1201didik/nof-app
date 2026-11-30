@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #fbf9f6; /* Бежевый фон */
+  color: #2d2d2d;
+}
+/* Анимация для всех кнопок на сайте */
+button, a {
+  transition: all 0.3s ease !important;
+}
+
+button:hover, a:hover {
+  transform: translateY(-2px); /* Кнопка чуть подпрыгивает вверх */
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4); /* Золотое свечение */
+  opacity: 0.9;
+}
+
+button:active, a:active {
+  transform: translateY(1px); /* Эффект нажатия */
+}
